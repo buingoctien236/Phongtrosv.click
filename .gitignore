@@ -1,0 +1,19 @@
+# Visual Studio
+bin/
+obj/
+Debug/
+Release/
+.vs/
+
+# Node.js
+node_modules/
+appsettings.Development.json
+appsettings.json
+# Logs
+*.log
+
+# User-specific
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
